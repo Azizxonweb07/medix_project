@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Medix – Departments</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-edit" viewBox="0 0 24 24">
+        <path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z" />
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+        <circle cx="12" cy="7" r="4" />
+      </symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24">
+        <path d="M3 6h18" />
+        <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" />
+        <path d="M10 11v6M14 11v6" />
+        <path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2" />
+      </symbol>
+    </svg>
+    <div class="app">
+      <!-- SIDEBAR -->
+      <aside class="sidebar" id="sidebar">
+        <div class="logo"><span class="logo__mark">✚</span> Medix.</div>
+
+        <nav class="menu">
+          <a href="#" class="menu__item"><span>▦</span> Dashboard</a>
+          <a href="#" class="menu__item"><span>🗓</span> Appointment</a>
+          <a href="#" class="menu__item"><span>👤</span> Doctors</a>
+          <a href="#" class="menu__item menu__item--active"
+            ><span>🏥</span> Departments</a
+          >
+          <a href="#" class="menu__item"><span>🛏</span> Patients</a>
+          <a href="#" class="menu__item"><span>💬</span> Chats</a>
+          <a href="#" class="menu__item"><span>📞</span> Calls</a>
+        </nav>
+
+        <button class="btn btn--block">+ Register Patients</button>
+
+        <div class="sidebar__bottom">
+          <div class="promo">🧑‍⚕️</div>
+          <a href="#" class="menu__item"><span>⚙</span> Settings</a>
+        </div>
+      </aside>
+      <div class="overlay" id="overlay"></div>
+
+      <!-- CONTENT -->
+      <div class="content">
+        <header class="header">
+          <button class="burger" id="burger" aria-label="Open menu">☰</button>
+          <input
+            class="search"
+            type="search"
+            placeholder="Search by patients..."
+          />
+          <div class="user">
+            <span class="avatar avatar--sm">D</span>
+            <span class="user__name">Deko</span>
+          </div>
+        </header>
+
+        <main class="main">
+          <section class="charts">
+            <!-- Donut -->
+            <article class="card">
+              <div class="card__head">
+                <h2 class="card__title">Patient Visit By Department</h2>
+                <span class="chip">Weekly</span>
+              </div>
+              <div class="donut-wrap">
+                <div class="donut">
+                  <div class="donut__center">
+                    <b>Overall</b><small>70%</small>
+                  </div>
+                </div>
+                <ul class="legend">
+                  <li>
+                    <i style="background: #d946ef"></i>
+                    <div>Cardiology<b>40%</b></div>
+                  </li>
+                  <li>
+                    <i style="background: #4f9bff"></i>
+                    <div>Neurology<b>20%</b></div>
+                  </li>
+                  <li>
+                    <i style="background: #8b5cf6"></i>
+                    <div>Dermatology<b>30%</b></div>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Bars -->
+            <article class="card">
+              <div class="card__head">
+                <h2 class="card__title">Employes</h2>
+                <p class="muted small">
+                  Number of staffs according to department
+                </p>
+              </div>
+              <div class="bars">
+                <div class="bar">
+                  <div class="bar__track">
+                    <div class="bar__fill" style="--h: 30%; --c: #4f9bff">
+                      <span>30%</span>
+                    </div>
+                  </div>
+                  <em>Emergency</em>
+                </div>
+                <div class="bar">
+                  <div class="bar__track">
+                    <div class="bar__fill" style="--h: 55%; --c: #d946ef">
+                      <span>55%</span>
+                    </div>
+                  </div>
+                  <em>ICU</em>
+                </div>
+                <div class="bar">
+                  <div class="bar__track">
+                    <div class="bar__fill" style="--h: 80%; --c: #8b3dff">
+                      <span>80%</span>
+                    </div>
+                  </div>
+                  <em>Neurology</em>
+                </div>
+                <div class="bar">
+                  <div class="bar__track">
+                    <div class="bar__fill" style="--h: 40%; --c: #ff4d7e">
+                      <span>40%</span>
+                    </div>
+                  </div>
+                  <em>Cardiology</em>
+                </div>
+                <div class="bar">
+                  <div class="bar__track">
+                    <div class="bar__fill" style="--h: 65%; --c: #34b53a">
+                      <span>65%</span>
+                    </div>
+                  </div>
+                  <em>Gynecology</em>
+                </div>
+                <div class="bar">
+                  <div class="bar__track">
+                    <div class="bar__fill" style="--h: 82%; --c: #ff7a50">
+                      <span>82%</span>
+                    </div>
+                  </div>
+                  <em>Urology</em>
+                </div>
+              </div>
+            </article>
+          </section>
+
+          <!-- Table -->
+          <section class="card">
+            <div class="card__head">
+              <h2 class="card__title">Department List</h2>
+              <button class="btn">Add Department</button>
+            </div>
+
+            <div class="table-wrap">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>Department Name</th>
+                    <th>Doctor</th>
+                    <th>Gender</th>
+                    <th>Head Of Department</th>
+                    <th>Action</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>ICU</td>
+                    <td>
+                      <span class="doc"
+                        ><span class="avatar" style="background: #fde4d3"
+                          >K</span
+                        >Kicker Nicil</span
+                      >
+                    </td>
+                    <td>Male</td>
+                    <td>Heidry kon</td>
+                    <td class="actions">
+                      <button aria-label="Edit">
+                        <svg class="icon"><use href="#i-edit" /></svg>
+                      </button>
+                      <button aria-label="Profile">
+                        <svg class="icon"><use href="#i-user" /></svg>
+                      </button>
+                      <button class="del" aria-label="Delete">
+                        <svg class="icon"><use href="#i-trash" /></svg>
+                      </button>
+                    </td>
+                    <td><span class="status status--on">Active</span></td>
+                  </tr>
+                  <tr>
+                    <td>Emergency</td>
+                    <td>
+                      <span class="doc"
+                        ><span class="avatar" style="background: #f9d5d5"
+                          >K</span
+                        >Killan James</span
+                      >
+                    </td>
+                    <td>Male</td>
+                    <td>Thomas Fletcher</td>
+                    <td class="actions">
+                      <button aria-label="Edit">
+                        <svg class="icon"><use href="#i-edit" /></svg>
+                      </button>
+                      <button aria-label="Profile">
+                        <svg class="icon"><use href="#i-user" /></svg>
+                      </button>
+                      <button class="del" aria-label="Delete">
+                        <svg class="icon"><use href="#i-trash" /></svg>
+                      </button>
+                    </td>
+                    <td><span class="status status--off">Inactive</span></td>
+                  </tr>
+                  <tr>
+                    <td>ICU</td>
+                    <td>
+                      <span class="doc"
+                        ><span class="avatar" style="background: #dcdfe6"
+                          >D</span
+                        >Deler Karon</span
+                      >
+                    </td>
+                    <td>Female</td>
+                    <td>Jonathan Doe</td>
+                    <td class="actions">
+                      <button aria-label="Edit">
+                        <svg class="icon"><use href="#i-edit" /></svg>
+                      </button>
+                      <button aria-label="Profile">
+                        <svg class="icon"><use href="#i-user" /></svg>
+                      </button>
+                      <button class="del" aria-label="Delete">
+                        <svg class="icon"><use href="#i-trash" /></svg>
+                      </button>
+                    </td>
+                    <td><span class="status status--on">Active</span></td>
+                  </tr>
+                  <tr>
+                    <td>Neurology</td>
+                    <td>
+                      <span class="doc"
+                        ><span class="avatar" style="background: #e9e4f7"
+                          >M</span
+                        >Michel Jon</span
+                      >
+                    </td>
+                    <td>Male</td>
+                    <td>Michel Liyo</td>
+                    <td class="actions">
+                      <button aria-label="Edit">
+                        <svg class="icon"><use href="#i-edit" /></svg>
+                      </button>
+                      <button aria-label="Profile">
+                        <svg class="icon"><use href="#i-user" /></svg>
+                      </button>
+                      <button class="del" aria-label="Delete">
+                        <svg class="icon"><use href="#i-trash" /></svg>
+                      </button>
+                    </td>
+                    <td><span class="status status--on">Active</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
